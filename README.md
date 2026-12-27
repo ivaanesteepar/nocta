@@ -13,7 +13,7 @@ Traduce páginas en tu propio ordenador, limpia los artículos y te deja control
 [![Windows](https://img.shields.io/badge/Windows-10%20y%2011-ff7059?style=for-the-badge&labelColor=17181c)](#-instalación)
 [![Gratis](https://img.shields.io/badge/precio-gratis-ff7059?style=for-the-badge&labelColor=17181c)](#-instalación)
 
-## [⬇️ Descargar Nocta para Windows](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)
+## [⬇️ Descargar Nocta para Windows](https://github.com/ivaanesteepar/nocta/releases/latest/download/Nocta.exe)
 
 [Qué tiene](#-qué-tiene) · [Privacidad](#-privacidad) · [Instalación](#-instalación) · [Atajos](#%EF%B8%8F-atajos) · [Preguntas](#-preguntas-frecuentes)
 
@@ -110,7 +110,7 @@ Esto es lo que Nocta consulta por su cuenta en internet:
 
 ## 🚀 Instalación
 
-1. **[Descarga `Instalar-Nocta.exe`](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)** y ábrelo.
+1. **[Descarga `Nocta.exe`](https://github.com/ivaanesteepar/nocta/releases/latest/download/Nocta.exe)** y ábrelo.
 2. Se instala sola y se abre. No pide permisos de administrador.
 3. En el menú ☰ puedes ponerla como navegador predeterminado y, en *Favoritos*, traerte los de tu navegador anterior.
 
@@ -188,7 +188,7 @@ Cuéntalo en <a href="https://github.com/ivaanesteepar/nocta/issues">Issues</a>.
 <br>
 <img src="imagenes/icono.svg" width="56" alt="">
 
-**[Descargar Nocta](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)**
+**[Descargar Nocta](https://github.com/ivaanesteepar/nocta/releases/latest/download/Nocta.exe)**
 
 <sub>Hecho de noche, para la noche.</sub>
 
