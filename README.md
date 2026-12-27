@@ -6,8 +6,8 @@
 
 ### El navegador que se queda despierto contigo
 
-Oscuro de verdad, sin anuncios y hecho a tu gusto.<br>
-Traduce páginas en tu propio ordenador, limpia los artículos y te deja controlar la música desde la portada.
+Oscuro de verdad, sin anuncios ni avisos de cookies, y hecho a tu gusto.<br>
+Pon dos webs a la vez, separa tus pestañas por temas y traduce páginas en tu propio ordenador.
 
 [![Última versión](https://img.shields.io/github/v/release/ivaanesteepar/nocta?style=for-the-badge&label=versi%C3%B3n&color=ff7059&labelColor=17181c)](https://github.com/ivaanesteepar/nocta/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20y%2011-ff7059?style=for-the-badge&labelColor=17181c)](#-instalación)
@@ -30,8 +30,10 @@ Traduce páginas en tu propio ordenador, limpia los artículos y te deja control
 La mayoría de navegadores son blancos y les añades un tema oscuro. **Nocta nació oscuro**: la ventana, los menús, la página de inicio y, si quieres, también las webs que no tienen modo noche.
 
 - 🛡️ **Anuncios y rastreadores fuera** desde el primer minuto, sin instalar extensiones.
+- 🍪 **Sin avisos de cookies** en muchas webs, y sin pulsar «Aceptar» por ti.
+- 🪟 **Pantalla dividida y espacios** para trabajar con dos webs a la vez y tener cada tema en su sitio.
 - 🌍 **Traduce sin enviar lo que lees a nadie**: la traducción se hace en tu ordenador.
-- 📖 **Modo lectura** para quedarte solo con el artículo.
+- 📖 **Modo lectura** para quedarte solo con el artículo, o que te lo lea en voz alta.
 - 🎵 **Tu música, en la portada**: YouTube Music, SoundCloud y tus apps de Spotify y Apple Music.
 - 🎨 **Tu color, tu fondo y tus widgets.**
 - 🔄 **Se actualiza sola.**
@@ -39,6 +41,24 @@ La mayoría de navegadores son blancos y les añades un tema oscuro. **Nocta nac
 <br>
 
 ## ✨ Qué tiene
+
+### 🪟 Dos webs a la vez, y cada tema en su espacio
+
+Un vídeo y tus apuntes, dos tiendas para comparar, el mapa y la lista. Pulsa <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> o haz clic derecho en un enlace y elige *Abrir enlace al lado*. Arrastra el centro para repartir el sitio.
+
+<img src="imagenes/dividida.webp" width="100%" alt="Pantalla dividida en Nocta: una ruta de viaje a la izquierda y un cuaderno a la derecha, dentro del espacio Viaje">
+
+Con los **espacios** separas las pestañas por temas: «Clase», «Trabajo», «Viaje»… cada uno con su nombre y su color. Cambias con un clic, y al volver todo sigue donde lo dejaste.
+
+### 🍪 Adiós a los avisos de cookies
+
+Nocta esconde esos carteles que tapan la web o pulsa «Rechazar» por ti, pero **no pulsa «Aceptar»**. Por eso, en las webs que solo dejan entrar si aceptas o pagas, el aviso sigue ahí y decides tú. Si una web falla, el escudo 🛡️ de la barra lo apaga solo en ella.
+
+### ⚡ Todo a mano con Ctrl + K
+
+<img src="imagenes/buscador.webp" width="100%" alt="Buscador rápido de Nocta, con órdenes y pestañas">
+
+Escribe un par de letras y salta a una pestaña, un favorito o cualquier opción del menú.
 
 ### 🌍 Traduce páginas en tu ordenador
 
@@ -53,6 +73,8 @@ Traduce a español, catalán, gallego, euskera, inglés, francés, alemán, ital
 ### 📖 Modo lectura
 
 Sin menús, sin barras laterales, sin distracciones. Eliges el tamaño y el tipo de letra, y el fondo oscuro, sepia o claro. Pulsa <kbd>F9</kbd>.
+
+Y si prefieres escuchar, pulsa **Escuchar**: Nocta lo lee con las voces de Windows, sin conexión, y va marcando por dónde va.
 
 <img src="imagenes/lectura.webp" width="100%" alt="Modo lectura de Nocta con fondo oscuro">
 
@@ -72,7 +94,7 @@ La portada empieza limpia y tú añades lo que quieras:
 
 ### 🎨 Hazlo tuyo
 
-Cambia el color de todo el navegador y pon la imagen de fondo que quieras.
+Cambia el color de todo el navegador y pon la imagen de fondo que quieras, o varias que vayan cambiando cada hora o cada día.
 
 <img src="imagenes/colores.webp" width="100%" alt="La página de inicio de Nocta en azul, verde y rosa">
 
@@ -83,6 +105,8 @@ Cambia el color de todo el navegador y pon la imagen de fondo que quieras.
 | ⭐ **Barra de favoritos** | Debajo de la dirección, con carpetas, como en Chrome |
 | 📥 **Importar favoritos** | Desde Chrome, Edge, Brave, Vivaldi, Opera y Opera GX |
 | 🔑 **Contraseñas** | Guardadas y cifradas en tu equipo |
+| 📸 **Capturas** | De un trozo, de lo que se ve o de la página entera |
+| 💾 **Copia de seguridad** | Tus favoritos, widgets, espacios, fondos y ajustes en un archivo |
 | 📺 **Vídeo flotante** | Sigue viendo el vídeo encima de otras ventanas |
 | 🕶️ **Ventana privada** | Al cerrarla, no queda historial ni sesiones |
 | 🌑 **Oscurecer webs** | Para las páginas que solo existen en blanco |
@@ -104,7 +128,7 @@ Esto es lo que Nocta consulta por su cuenta en internet:
 | Sugerencias mientras escribes | El buscador que hayas elegido | Viene apagado; tú decides si lo enciendes en el menú ☰ |
 | Archivos de idioma, al traducir | El registro público de Mozilla | No usar la traducción |
 | El tiempo de tu ciudad | Open-Meteo | No poner ese widget |
-| Listas para bloquear anuncios | Ghostery, a través de GitHub | — |
+| Listas para bloquear anuncios y avisos de cookies | Ghostery, a través de GitHub | — |
 
 <br>
 
@@ -128,6 +152,10 @@ Las versiones siguientes llegan solas: cuando haya una, verás el botón **Actua
 | <kbd>Ctrl</kbd> + <kbd>T</kbd> · <kbd>Ctrl</kbd> + <kbd>W</kbd> | Abrir · cerrar pestaña |
 | <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>T</kbd> | Recuperar la pestaña cerrada |
 | <kbd>Ctrl</kbd> + <kbd>Tab</kbd> · <kbd>Ctrl</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de pestaña |
+| <kbd>Ctrl</kbd> + <kbd>K</kbd> | Buscador rápido |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> | Dividir la pantalla · volver a una |
+| <kbd>Alt</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de espacio |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>S</kbd> | Capturar un trozo de la página |
 | <kbd>Ctrl</kbd> + <kbd>L</kbd> | Ir a la barra de dirección |
 | <kbd>Ctrl</kbd> + <kbd>D</kbd> · <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>B</kbd> | Guardar en favoritos · mostrar u ocultar la barra |
 | <kbd>F9</kbd> | Modo lectura |
@@ -152,6 +180,12 @@ Con su aplicación de Windows. Ponle música y aparecerá en el widget de la pá
 <summary><b>¿Funcionan las webs de Netflix o Spotify?</b></summary>
 <br>
 De momento no se reproducen dentro de Nocta. Usan una protección de contenido (Widevine) que necesita una licencia que Nocta no tiene.
+</details>
+
+<details>
+<summary><b>¿Por qué en algunas webs sigo viendo el aviso de cookies?</b></summary>
+<br>
+Porque solo dejan entrar si aceptas o pagas, o porque su aviso aún no está en las listas. Nocta no acepta por ti: eso lo decides tú.
 </details>
 
 <details>
@@ -182,7 +216,7 @@ Cuéntalo en <a href="https://github.com/ivaanesteepar/nocta/issues">Issues</a>.
 
 ## 🙏 Hecho con
 
-[Electron](https://www.electronjs.org/) y Chromium · [Ghostery Adblocker](https://github.com/ghostery/adblocker) (MPL 2.0) · [Bergamot y los modelos de traducción de Mozilla](https://github.com/mozilla/translations) (MPL 2.0) · [Readability](https://github.com/mozilla/readability) (Apache 2.0) · [franc](https://github.com/wooorm/franc) (MIT) · [Open-Meteo](https://open-meteo.com/) para el tiempo
+[Electron](https://www.electronjs.org/) y Chromium · [Ghostery Adblocker](https://github.com/ghostery/adblocker) (MPL 2.0), con las listas de [EasyList](https://easylist.to/) y [uBlock Origin](https://github.com/uBlockOrigin/uAssets) · [Bergamot y los modelos de traducción de Mozilla](https://github.com/mozilla/translations) (MPL 2.0) · [Readability](https://github.com/mozilla/readability) (Apache 2.0) · [franc](https://github.com/wooorm/franc) (MIT) · [Open-Meteo](https://open-meteo.com/) para el tiempo
 
 <div align="center">
 <br>
