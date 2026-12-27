@@ -1,7 +1,189 @@
+<div align="center">
+
+<img src="imagenes/icono.svg" width="150" alt="Icono de Nocta: una luna con cuernos">
+
 # Nocta
 
-Navegador web de escritorio con tema oscuro para Windows.
+### El navegador que se queda despierto contigo
 
-**[Descargar la última versión](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)**
+Oscuro de verdad, sin anuncios y hecho a tu gusto.<br>
+Traduce páginas en tu propio ordenador, limpia los artículos y te deja controlar la música desde la portada.
 
-El instalador no está firmado, así que Windows puede mostrar un aviso la primera vez. Nocta se actualiza sola a partir de la versión 1.6.
+[![Última versión](https://img.shields.io/github/v/release/ivaanesteepar/nocta?style=for-the-badge&label=versi%C3%B3n&color=ff7059&labelColor=17181c)](https://github.com/ivaanesteepar/nocta/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20y%2011-ff7059?style=for-the-badge&labelColor=17181c)](#-instalación)
+[![Gratis](https://img.shields.io/badge/precio-gratis-ff7059?style=for-the-badge&labelColor=17181c)](#-instalación)
+
+## [⬇️ Descargar Nocta para Windows](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)
+
+[Qué tiene](#-qué-tiene) · [Privacidad](#-privacidad) · [Instalación](#-instalación) · [Atajos](#%EF%B8%8F-atajos) · [Preguntas](#-preguntas-frecuentes)
+
+<br>
+
+<img src="imagenes/inicio.webp" width="100%" alt="Página de inicio de Nocta, con el buscador, los accesos directos y los widgets de música, reloj y tiempo">
+
+</div>
+
+<br>
+
+## 🌙 ¿Por qué Nocta?
+
+La mayoría de navegadores son blancos y les añades un tema oscuro. **Nocta nació oscuro**: la ventana, los menús, la página de inicio y, si quieres, también las webs que no tienen modo noche.
+
+- 🛡️ **Anuncios y rastreadores fuera** desde el primer minuto, sin instalar extensiones.
+- 🌍 **Traduce sin enviar lo que lees a nadie**: la traducción se hace en tu ordenador.
+- 📖 **Modo lectura** para quedarte solo con el artículo.
+- 🎵 **Tu música, en la portada**, con carátula y botones.
+- 🎨 **Tu color, tu fondo y tus widgets.**
+- 🔄 **Se actualiza sola.**
+
+<br>
+
+## ✨ Qué tiene
+
+### 🌍 Traduce páginas en tu ordenador
+
+Abres una web en otro idioma, pulsas un botón y la lees en el tuyo. El texto **no sale de tu equipo**: la primera vez se descarga el idioma, y después la traducción funciona incluso sin conexión.
+
+| Antes | Después |
+| :---: | :---: |
+| <img src="imagenes/original.webp" alt="Artículo original en inglés"> | <img src="imagenes/traducida.webp" alt="El mismo artículo traducido al español"> |
+
+Traduce a español, catalán, gallego, euskera, inglés, francés, alemán, italiano y portugués, desde decenas de idiomas. Mientras bajas por la página, sigue traduciendo. Otro clic y vuelve el original.
+
+### 📖 Modo lectura
+
+Sin menús, sin barras laterales, sin distracciones. Eliges el tamaño y el tipo de letra, y el fondo oscuro, sepia o claro. Pulsa <kbd>F9</kbd>.
+
+<img src="imagenes/lectura.webp" width="100%" alt="Modo lectura de Nocta con fondo oscuro">
+
+### 🎵 Música y widgets en la página de inicio
+
+<img src="imagenes/widgets.webp" align="right" width="52%" alt="Widgets de música, reloj y tiempo">
+
+La portada empieza limpia y tú añades lo que quieras:
+
+- **Música**: lo que suena en cualquier pestaña, con pausa, anterior, siguiente y barra de tiempo
+- **Tiempo** de tu ciudad
+- **Reloj** y **calendario**
+- **Notas** y **tareas**
+- **Cuenta atrás** para lo que esperas
+
+<br clear="right">
+
+### 🎨 Hazlo tuyo
+
+Cambia el color de todo el navegador y pon la imagen de fondo que quieras.
+
+<img src="imagenes/colores.webp" width="100%" alt="La página de inicio de Nocta en azul, verde y rosa">
+
+### 🧰 Y todo lo del día a día
+
+| | |
+| --- | --- |
+| ⭐ **Barra de favoritos** | Debajo de la dirección, con carpetas, como en Chrome |
+| 📥 **Importar favoritos** | Desde Chrome, Edge, Brave, Vivaldi, Opera y Opera GX |
+| 🔑 **Contraseñas** | Guardadas y cifradas en tu equipo |
+| 📺 **Vídeo flotante** | Sigue viendo el vídeo encima de otras ventanas |
+| 🕶️ **Ventana privada** | Al cerrarla, no queda historial ni sesiones |
+| 🌑 **Oscurecer webs** | Para las páginas que solo existen en blanco |
+| 😴 **Pestañas dormidas** | Las que no usas dejan de gastar memoria |
+| 📌 **Pestañas** | Fijar, silenciar, reabrir las cerradas y recuperarlas al volver |
+| 🔎 **Tu buscador** | Google, DuckDuckGo o Bing, con sugerencias al escribir |
+
+<br>
+
+## 🔒 Privacidad
+
+Nocta no tiene cuentas, ni publicidad, ni estadísticas de uso. Tu historial, tus favoritos, tus contraseñas y tus notas **se guardan en tu ordenador**.
+
+Esto es lo que Nocta consulta por su cuenta en internet:
+
+| Qué | Con quién | Cómo evitarlo |
+| --- | --- | --- |
+| Versiones nuevas | GitHub | Menú ☰ → *Actualizar automáticamente* |
+| Sugerencias mientras escribes | El buscador que hayas elegido | Viene apagado; tú decides si lo enciendes en el menú ☰ |
+| Archivos de idioma, al traducir | El registro público de Mozilla | No usar la traducción |
+| El tiempo de tu ciudad | Open-Meteo | No poner ese widget |
+| Listas para bloquear anuncios | Ghostery, a través de GitHub | — |
+
+<br>
+
+## 🚀 Instalación
+
+1. **[Descarga `Instalar-Nocta.exe`](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)** y ábrelo.
+2. Se instala sola y se abre. No pide permisos de administrador.
+3. En el menú ☰ puedes ponerla como navegador predeterminado y, en *Favoritos*, traerte los de tu navegador anterior.
+
+> [!NOTE]
+> Nocta es un proyecto personal y el instalador **no lleva firma digital de pago**, así que Windows puede mostrar «Windows protegió su PC». Si lo has descargado de esta página y quieres seguir, pulsa **Más información → Ejecutar de todas formas**.
+
+Las versiones siguientes llegan solas: cuando haya una, verás el botón **Actualizar**.
+
+<br>
+
+## ⌨️ Atajos
+
+| Atajo | Qué hace |
+| --- | --- |
+| <kbd>Ctrl</kbd> + <kbd>T</kbd> · <kbd>Ctrl</kbd> + <kbd>W</kbd> | Abrir · cerrar pestaña |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>T</kbd> | Recuperar la pestaña cerrada |
+| <kbd>Ctrl</kbd> + <kbd>Tab</kbd> · <kbd>Ctrl</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de pestaña |
+| <kbd>Ctrl</kbd> + <kbd>L</kbd> | Ir a la barra de dirección |
+| <kbd>Ctrl</kbd> + <kbd>D</kbd> · <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>B</kbd> | Guardar en favoritos · mostrar u ocultar la barra |
+| <kbd>F9</kbd> | Modo lectura |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>P</kbd> | Vídeo flotante |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>N</kbd> | Ventana privada |
+| <kbd>Ctrl</kbd> + <kbd>M</kbd> | Silenciar la pestaña |
+| <kbd>Ctrl</kbd> + <kbd>F</kbd> | Buscar en la página |
+| <kbd>Ctrl</kbd> + <kbd>H</kbd> · <kbd>Ctrl</kbd> + <kbd>J</kbd> | Historial · descargas |
+| <kbd>F11</kbd> | Pantalla completa |
+
+<br>
+
+## 💬 Preguntas frecuentes
+
+<details>
+<summary><b>¿Funcionan Netflix y Spotify?</b></summary>
+<br>
+De momento no. Usan una protección de contenido (Widevine) que necesita una licencia que Nocta no tiene. YouTube, YouTube Music y SoundCloud no la necesitan.
+</details>
+
+<details>
+<summary><b>¿Puedo instalar extensiones de Chrome?</b></summary>
+<br>
+No. A cambio, el bloqueador, la traducción, el modo lectura y las contraseñas ya vienen dentro.
+</details>
+
+<details>
+<summary><b>¿La traducción es perfecta?</b></summary>
+<br>
+No: es automática y a veces se equivoca, sobre todo con palabras sueltas o juegos de palabras. Para entender un artículo, va muy bien.
+</details>
+
+<details>
+<summary><b>¿Hay versión para Mac, Linux o móvil?</b></summary>
+<br>
+Por ahora solo Windows de 64 bits.
+</details>
+
+<details>
+<summary><b>¿Algo no va bien o tienes una idea?</b></summary>
+<br>
+Cuéntalo en <a href="https://github.com/ivaanesteepar/nocta/issues">Issues</a>.
+</details>
+
+<br>
+
+## 🙏 Hecho con
+
+[Electron](https://www.electronjs.org/) y Chromium · [Ghostery Adblocker](https://github.com/ghostery/adblocker) (MPL 2.0) · [Bergamot y los modelos de traducción de Mozilla](https://github.com/mozilla/translations) (MPL 2.0) · [Readability](https://github.com/mozilla/readability) (Apache 2.0) · [franc](https://github.com/wooorm/franc) (MIT) · [Open-Meteo](https://open-meteo.com/) para el tiempo
+
+<div align="center">
+<br>
+<img src="imagenes/icono.svg" width="56" alt="">
+
+**[Descargar Nocta](https://github.com/ivaanesteepar/nocta/releases/latest/download/Instalar-Nocta.exe)**
+
+<sub>Hecho de noche, para la noche.</sub>
+
+</div>
