@@ -32,7 +32,7 @@ La mayoría de navegadores son blancos y les añades un tema oscuro. **Nocta nac
 - 🛡️ **Anuncios y rastreadores fuera** desde el primer minuto, sin instalar extensiones.
 - 🌍 **Traduce sin enviar lo que lees a nadie**: la traducción se hace en tu ordenador.
 - 📖 **Modo lectura** para quedarte solo con el artículo.
-- 🎵 **Tu música, en la portada**, con carátula y botones.
+- 🎵 **Tu música, en la portada**: YouTube Music, SoundCloud y tus apps de Spotify y Apple Music.
 - 🎨 **Tu color, tu fondo y tus widgets.**
 - 🔄 **Se actualiza sola.**
 
@@ -62,7 +62,7 @@ Sin menús, sin barras laterales, sin distracciones. Eliges el tamaño y el tipo
 
 La portada empieza limpia y tú añades lo que quieras:
 
-- **Música**: lo que suena en cualquier pestaña, con pausa, anterior, siguiente y barra de tiempo
+- **Música**: lo que suena en cualquier pestaña, o en tus apps de **Spotify** y **Apple Music**, con pausa, anterior, siguiente y barra de tiempo
 - **Tiempo** de tu ciudad
 - **Reloj** y **calendario**
 - **Notas** y **tareas**
@@ -143,9 +143,15 @@ Las versiones siguientes llegan solas: cuando haya una, verás el botón **Actua
 ## 💬 Preguntas frecuentes
 
 <details>
-<summary><b>¿Funcionan Netflix y Spotify?</b></summary>
+<summary><b>¿Cómo uso Spotify o Apple Music?</b></summary>
 <br>
-De momento no. Usan una protección de contenido (Widevine) que necesita una licencia que Nocta no tiene. YouTube, YouTube Music y SoundCloud no la necesitan.
+Con su aplicación de Windows. Ponle música y aparecerá en el widget de la página de inicio, con sus botones. Nocta usa los controles multimedia de Windows, los mismos que las teclas del teclado: no te pide la cuenta ni la contraseña.
+</details>
+
+<details>
+<summary><b>¿Funcionan las webs de Netflix o Spotify?</b></summary>
+<br>
+De momento no se reproducen dentro de Nocta. Usan una protección de contenido (Widevine) que necesita una licencia que Nocta no tiene.
 </details>
 
 <details>
