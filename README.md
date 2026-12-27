@@ -32,6 +32,8 @@ La mayoría de navegadores son blancos y les añades un tema oscuro. **Nocta nac
 - 🛡️ **Anuncios y rastreadores fuera** desde el primer minuto, sin instalar extensiones.
 - 🍪 **Sin avisos de cookies** en muchas webs, y sin pulsar «Aceptar» por ti.
 - 🪟 **Pantalla dividida y espacios** para trabajar con dos webs a la vez y tener cada tema en su sitio.
+- 📌 **Panel lateral** con tu chat, tus notas o la web que quieras, siempre a la vista.
+- 🎯 **Modo concentración** que deja en pausa las webs que te distraen.
 - 🌍 **Traduce sin enviar lo que lees a nadie**: la traducción se hace en tu ordenador.
 - 📖 **Modo lectura** para quedarte solo con el artículo, o que te lo lea en voz alta.
 - 🎵 **Tu música, en la portada**: YouTube Music, SoundCloud y tus apps de Spotify y Apple Music.
@@ -49,6 +51,22 @@ Un vídeo y tus apuntes, dos tiendas para comparar, el mapa y la lista. Pulsa <k
 <img src="imagenes/dividida.webp" width="100%" alt="Pantalla dividida en Nocta: una ruta de viaje a la izquierda y un cuaderno a la derecha, dentro del espacio Viaje">
 
 Con los **espacios** separas las pestañas por temas: «Clase», «Trabajo», «Viaje»… cada uno con su nombre y su color. Cambias con un clic, y al volver todo sigue donde lo dejaste.
+
+### 📌 Lo de siempre, siempre al lado
+
+Abre el **panel lateral** con <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>L</kbd> y ten a mano WhatsApp, Telegram, tu correo, un asistente o cualquier otra web mientras navegas. Te avisa de los mensajes sin leer si la web los cuenta, y trae un bloc de notas que se guarda solo.
+
+<img src="imagenes/lateral.webp" width="100%" alt="Panel lateral de Nocta: una conversación a la derecha mientras se lee una ruta de viaje">
+
+### 🎯 Modo concentración
+
+Elige un tiempo y las webs que te distraen. Nocta no las abre hasta que acabe la cuenta atrás, y silencia las que ya tenías abiertas. Al terminar, siguen donde estaban.
+
+<img src="imagenes/concentracion.webp" width="100%" alt="Modo concentración: youtube.com está en pausa y quedan 24 minutos y 56 segundos">
+
+### 🔖 Leer más tarde, también sin internet
+
+Pulsa el marcador de la barra o <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>A</kbd> y Nocta guarda el artículo en tu ordenador, con sus fotos y sin anuncios. Lo abres cuando quieras, aunque no haya conexión, y también puedes escucharlo.
 
 ### 🍪 Adiós a los avisos de cookies
 
@@ -106,7 +124,7 @@ Cambia el color de todo el navegador y pon la imagen de fondo que quieras, o var
 | 📥 **Importar favoritos** | Desde Chrome, Edge, Brave, Vivaldi, Opera y Opera GX |
 | 🔑 **Contraseñas** | Guardadas y cifradas en tu equipo |
 | 📸 **Capturas** | De un trozo, de lo que se ve o de la página entera |
-| 💾 **Copia de seguridad** | Tus favoritos, widgets, espacios, fondos y ajustes en un archivo |
+| 💾 **Copia de seguridad** | Tus favoritos, widgets, espacios, panel lateral, fondos y ajustes en un archivo |
 | 📺 **Vídeo flotante** | Sigue viendo el vídeo encima de otras ventanas |
 | 🕶️ **Ventana privada** | Al cerrarla, no queda historial ni sesiones |
 | 🌑 **Oscurecer webs** | Para las páginas que solo existen en blanco |
@@ -154,6 +172,8 @@ Las versiones siguientes llegan solas: cuando haya una, verás el botón **Actua
 | <kbd>Ctrl</kbd> + <kbd>Tab</kbd> · <kbd>Ctrl</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de pestaña |
 | <kbd>Ctrl</kbd> + <kbd>K</kbd> | Buscador rápido |
 | <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> | Dividir la pantalla · volver a una |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>L</kbd> | Abrir o cerrar el panel lateral |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>A</kbd> | Guardar para leer más tarde |
 | <kbd>Alt</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de espacio |
 | <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>S</kbd> | Capturar un trozo de la página |
 | <kbd>Ctrl</kbd> + <kbd>L</kbd> | Ir a la barra de dirección |
