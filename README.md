@@ -46,9 +46,9 @@ La mayoría de navegadores son blancos y les añades un tema oscuro. **Nocta nac
 
 ### 🪟 Dos webs a la vez, y cada tema en su espacio
 
-Un vídeo y tus apuntes, dos tiendas para comparar, el mapa y la lista. Pulsa <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> o haz clic derecho en un enlace y elige *Abrir enlace al lado*. Arrastra el centro para repartir el sitio.
+Un vídeo y tus apuntes, dos tiendas para comparar, el mapa y la lista. Pulsa <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> o haz clic derecho en un enlace y elige *Abrir enlace al lado*. Las dos comparten **una sola pestaña**, así que se mueven, se fijan y se cierran juntas. Arrastra el centro para repartir el sitio.
 
-<img src="imagenes/dividida.webp" width="100%" alt="Pantalla dividida en Nocta: una ruta de viaje a la izquierda y un cuaderno a la derecha, dentro del espacio Viaje">
+<img src="imagenes/dividida.webp" width="100%" alt="Pantalla dividida en Nocta: una ruta de viaje y un cuaderno, uno al lado del otro en la misma pestaña, dentro del espacio Viaje">
 
 Con los **espacios** separas las pestañas por temas: «Clase», «Trabajo», «Viaje»… cada uno con su nombre y su color. Cambias con un clic, y al volver todo sigue donde lo dejaste.
 
@@ -167,11 +167,11 @@ Las versiones siguientes llegan solas: cuando haya una, verás el botón **Actua
 
 | Atajo | Qué hace |
 | --- | --- |
-| <kbd>Ctrl</kbd> + <kbd>T</kbd> · <kbd>Ctrl</kbd> + <kbd>W</kbd> | Abrir · cerrar pestaña |
+| <kbd>Ctrl</kbd> + <kbd>T</kbd> · <kbd>Ctrl</kbd> + <kbd>W</kbd> | Abrir · cerrar pestaña (o solo una mitad, si está dividida) |
 | <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>T</kbd> | Recuperar la pestaña cerrada |
 | <kbd>Ctrl</kbd> + <kbd>Tab</kbd> · <kbd>Ctrl</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de pestaña |
 | <kbd>Ctrl</kbd> + <kbd>K</kbd> | Buscador rápido |
-| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> | Dividir la pantalla · volver a una |
+| <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>D</kbd> | Dividir la pantalla · separarla en dos pestañas |
 | <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>L</kbd> | Abrir o cerrar el panel lateral |
 | <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>A</kbd> | Guardar para leer más tarde |
 | <kbd>Alt</kbd> + <kbd>1</kbd>…<kbd>9</kbd> | Cambiar de espacio |
